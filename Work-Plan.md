@@ -41,10 +41,27 @@ end
 var arr: array 10 num
 var i: num
 i := 0
-while i < 10 do
-    
+while i < 10 loop
+    arr[i] := i
 end
 ```
 
 ## Stage 4
+- Functions
+
+### Example
+```
+def add (var x: num, var y: num): num do
+    return x + y
+end
+
+def printArr (var arr: array 10 num) do
+    var i: num
+    i := 0
+    while i < 10 loop
+        print(arr[i])
+    end
+end
+```
+## Stage 5
 If enough time remains in the course, an attempt will be made at integrating [LSP](https://microsoft.github.io/language-server-protocol/) into the compiler.
