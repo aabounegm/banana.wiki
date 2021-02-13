@@ -9,7 +9,7 @@ Type        ::= 'num' | 'array', IntegerLiteral, Type
 VarAssign   ::= Identifier, ':=', Expression
 
 IfStatement ::= 'if', Expression, 'then', { Statement }, ['else', { Statement }], 'end'
-WhileLoop   ::= 'while', Expression, 'do', { Statement }, 'end'
+WhileLoop   ::= 'while', Expression, 'loop', { Statement }, 'end'
 
 Print       ::= 'print', '(', Expression, ')'
 
