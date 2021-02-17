@@ -1,7 +1,7 @@
 The following grammar represents the syntax of our language:
 ```ebnf
 Program     ::= { Statement }
-Statement   ::= VarDecl | VarAssign | IfStatement | WhileLoop | Print
+Statement   ::= VarDecl | VarAssign | IfStatement | WhileLoop | FuncCall
 
 FuncDef     ::= 'def', Identifier, '(', [ Params ], ')', [ ':', Type ], 'do', { Statement }, 'end'
 Params      ::= VarDecl | VarDecl, ',', Params 
